@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="KASIQ.com - Soluções digitais premium, criação de sites e design de alta performance.">
+    <title>KASIQ.com | Soluções Digitais & Web Design</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="IMAGENS/logo.png" alt="KASIQ.com" class="logo-img">
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="#services">Serviços</a>
+                <a href="#solutions">Soluções</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#social">Redes</a>
+                <a href="#contact" class="btn btn-sm btn-primary">Fale Conosco</a>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">
+                <img src="IMAGENS/logo.png" alt="KASIQ.com" class="logo-img">
+            </a>
+            <button class="close-menu-btn" aria-label="Fechar Menu">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav-links">
+            <a href="#services">Serviços</a>
+            <a href="#solutions">Soluções</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#social">Redes</a>
+            <a href="#contact">Fale Conosco</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-content">
+
+            <h1 class="hero-title fade-in-up" style="animation-delay: 0.2s;">
+                Design que <span class="gradient-text">Impulsiona</span> <br>
+                O Seu Negócio
+            </h1>
+            <p class="hero-description fade-in-up" style="animation-delay: 0.3s;">
+                Criamos experiências digitais imersivas, sites de alta performance e estratégias que conectam sua marca
+                ao futuro. Modernidade, fluidez e resultados.
+            </p>
+            <div class="hero-actions fade-in-up" style="animation-delay: 0.4s;">
+                <a href="#contact" class="btn btn-primary">Começar Projeto</a>
+                <a href="#portfolio" class="btn btn-secondary">Ver Trabalhos</a>
+            </div>
+
+            <!-- Abstract Visual Elements -->
+            <div class="hero-visuals fade-in-up" style="animation-delay: 0.6s;">
+                <div class="glass-card float-animation">
+                    <i data-lucide="palette" class="icon-lg"></i>
+                    <div>
+                        <strong>Design Premium</strong>
+                        <span class="text-sm">Identidade única</span>
+                    </div>
+                </div>
+                <div class="glass-card float-animation delay-1">
+                    <i data-lucide="trending-up" class="icon-lg"></i>
+                    <div>
+                        <strong>Alta Performance</strong>
+                        <span class="text-sm">SEO e Velocidade</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">O Que Fazemos</span>
+                <h2 class="section-title">Soluções Digitais Completas</h2>
+            </div>
+
+            <div class="grid services-grid">
+                <div class="service-card reveal delay-1">
+                    <div class="icon-box"><i data-lucide="layout"></i></div>
+                    <h3>Web Design & UI/UX</h3>
+                    <p>Interfaces deslumbrantes focadas na experiência do usuário e conversão.</p>
+                </div>
+                <div class="service-card reveal delay-2">
+                    <div class="icon-box"><i data-lucide="shopping-bag"></i></div>
+                    <h3>E-commerce</h3>
+                    <p>Lojas virtuais robustas e seguras para vender 24/7 com máxima eficiência.</p>
+                </div>
+                <div class="service-card reveal delay-3">
+                    <div class="icon-box"><i data-lucide="smartphone"></i></div>
+                    <h3>Responsividade</h3>
+                    <p>Sites que funcionam perfeitamente em qualquer dispositivo, do mobile ao desktop.</p>
+                </div>
+                <div class="service-card reveal delay-4">
+                    <div class="icon-box"><i data-lucide="search"></i></div>
+                    <h3>SEO & Performance</h3>
+                    <p>Otimização para motores de busca para colocar sua empresa no topo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Solutions Section -->
+    <section id="solutions" class="section solutions">
+        <div class="container solutions-container">
+            <div class="solutions-content reveal">
+                <span class="section-subtitle">Por que nós?</span>
+                <h2 class="section-title">Tecnologia e Criatividade <br> em Sincronia</h2>
+                <p>Não entregamos apenas código. Entregamos valor. Nossa abordagem combina design estético com
+                    engenharia robusta.</p>
+                <ul class="feature-list">
+                    <li><i data-lucide="check-circle"></i> Design Futurista (Glassmorphism & Neumorphism)</li>
+                    <li><i data-lucide="check-circle"></i> Animações Fluidas e Interativas</li>
+                    <li><i data-lucide="check-circle"></i> Suporte Especializado 24/7</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline">Saiba Mais</a>
+            </div>
+            <div class="solutions-image reveal delay-2">
+                <!-- Placeholder for an abstract tech image/illustration -->
+                <div class="abstract-shape"></div>
+                <div class="glass-panel" id="dynamic-panel">
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfação</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Nossos Trabalhos</span>
+                <h2 class="section-title">Projetos em Destaque</h2>
+                <p style="margin-top: 15px; color: var(--text-secondary); max-width: 600px; margin-inline: auto;">
+                    Clique no link abaixo e veja um dos nossos trabalhos já realizados.
+                </p>
+            </div>
+
+            <div class="grid portfolio-grid">
+                <!-- Project Card 1: Confraria da Carne -->
+                <a href="https://kauansilva7.github.io/confraoficialcarne/" target="_blank"
+                    class="portfolio-card reveal delay-1">
+                    <div class="portfolio-image">
+                        <img src="IMAGENS/FOTOS PORTFOLIO/WhatsApp Image 2026-01-22 at 00.42.23.jpeg"
+                            alt="Confraria da Carne" class="project-thumb">
+                        <div class="portfolio-overlay">
+                            <i data-lucide="external-link"></i>
+                            <span style="margin-left: 10px; color: white; font-weight: 500;">Visitar Site</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Confraria da Carne</h3>
+                        <p>Website Moderno, Responsivo e com WhatsApp integrado para otimizar pedidos.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section id="social" class="section social">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Conecte-se</span>
+                <h2 class="section-title">Siga a KASIQ</h2>
+            </div>
+
+            <div class="grid social-grid">
+                <a href="https://www.instagram.com/kasiq.dev/" target="_blank" class="social-card instagram reveal">
+                    <div class="icon-box"><i data-lucide="instagram"></i></div>
+                    <h3>Instagram</h3>
+                    <p>Bastidores e novidades diárias.</p>
+                </a>
+                <a href="https://wa.me/5519984608662?text=Ol%C3%A1%2C%20entrei%20em%20contato%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20servi%C3%A7os%20de%20desenvolvimento%20web%20e%20solu%C3%A7%C3%B5es%20digitais."
+                    target="_blank" class="social-card whatsapp reveal">
+                    <div class="icon-box"><i data-lucide="message-circle"></i></div>
+                    <h3>WhatsApp</h3>
+                    <p>Fale diretamente conosco.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="section cta">
+        <div class="container">
+            <div class="cta-box reveal">
+                <h2>Pronto para elevar seu negócio?</h2>
+                <p>Vamos criar algo incrível juntos. Solicite um orçamento hoje mesmo.</p>
+                <form class="cta-form" id="newsletter-form">
+                    <input type="email" placeholder="Seu melhor e-mail" required>
+                    <button type="submit" class="btn btn-primary">Vamos Conversar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="IMAGENS/logo.png" alt="KASIQ.com" class="logo-img">
+                </a>
+                <p>Transformando ideias em realidade digital.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Empresa</h4>
+                <a href="#">Sobre</a>
+                <a href="#">Carreiras</a>
+                <a href="#">Blog</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Privacidade</a>
+                <a href="#">Termos</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.instagram.com/kasiq.dev/" target="_blank" aria-label="Instagram"><i
+                        data-lucide="instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                <a href="#" aria-label="Linkedin"><i data-lucide="linkedin"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 KASIQ.com. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
